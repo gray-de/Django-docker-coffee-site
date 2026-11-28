@@ -92,7 +92,3 @@ docker compose -f docker-compose.yml down
 - `project/docker-compose.prod.yml` — Compose для Gunicorn, Nginx и PostgreSQL;
 - `project/nginx/` — конфигурация Nginx;
 - `project/reqs.txt` — Python-зависимости.
-
-## Тесты
-
-В приложении есть файл `project/blog/tests.py`, но он содержит пустой каркас. Отдельная настроенная инструкция по запуску тестов в репозитории отсутствует.
